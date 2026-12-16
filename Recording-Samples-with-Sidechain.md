@@ -1,6 +1,6 @@
 # Recording samples with sidechain
 
-Sidechain recording captures audio from another track in your DAW onto a Sampler pad. The Sampler has a `Sidechain In` auxiliary audio input bus. Route a track to that bus, then record it onto a pad.
+Sidechain recording captures audio from a mic, input or another track in your DAW onto a Sampler pad. The Sampler has a `Sidechain In` auxiliary audio input bus. Route an input or track to that bus, then record it onto a pad.
 
 ![Sampler pads in armed state](https://raw.githubusercontent.com/codenamegary/basic-sampler-vst/main/screenshot-rec-armed.png)
 
@@ -9,7 +9,7 @@ Sidechain recording captures audio from another track in your DAW onto a Sampler
 1. Route a track to the Sampler's `Sidechain In` input. See [Host setup](#host-setup).
 2. Hold `Ctrl` (macOS: `Cmd`) to arm the pads. Pads show their armed state.
 3. Press and hold a pad. Recording starts on that pad.
-4. Play the source track.
+4. Record through your mic.
 5. Release the pad to stop. The sample is stored on the pad.
 
 You can also hold the `Rec` button in the inspector to record onto the selected pad.
